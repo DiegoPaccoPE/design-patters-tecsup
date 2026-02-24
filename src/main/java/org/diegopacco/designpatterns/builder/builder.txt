@@ -1,0 +1,19 @@
+patron de diseno builder que es un patrón creacional.
+Su objetivo principal es permitir la construcción de objetos complejos paso a paso,
+separando el proceso de construcción del objeto final.
+
+Supongamos que queremos crear una computadora personalizada.
+Nuestra clase Computer tiene varios atributos como
+
+public class Computer {
+
+    // Atributos
+    private String cpu;
+    private String ram;
+    private String gpu;
+    private String ssd;
+    private boolean rgb;
+    private boolean liquidCooling;
+}
+
+new Computer("Intel i5", "16GB", null, "512GB", false, false);
